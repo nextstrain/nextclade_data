@@ -19,6 +19,7 @@ from lib.container import dict_get, dict_get_required, find_index_by, first, for
 from lib.reporting import reporter
 from lib.reporting_model import DefectFinding, Severity
 from lib.schema import validate_pathogen_json, ValidationContext
+from lib.tip_label import tip_label_findings
 from lib.date import now_iso, iso_to_iso_safe
 from lib.fasta import fasta_read_exactly_one_seq, fasta_read
 from lib.fs import json_read, find_files, json_write, copy, make_zip, file_write, rmrf, ensure_dir
@@ -142,6 +143,7 @@ def index_one_dataset(args, pathogen_json_path: str, dataset: object, tag: str, 
 
     ref = get_ref_seq(pathogen_json, dataset_dir)
     check_ref_seq_mismatch(path, ref, pathogen_json, dataset_dir)
+    check_tip_label(path, pathogen_json, dataset_dir)
 
     # get references for minimizer index (may be multiple)
     minimizer_refs = get_minimizer_refs(pathogen_json, dataset_dir)
@@ -276,6 +278,14 @@ def check_ref_seq_mismatch(path, standalone_ref, pathogen_json, dataset_dir) -> 
             },
           )
         )
+
+
+def check_tip_label(path, pathogen_json, dataset_dir) -> None:
+  tree_filename = dict_get(pathogen_json, ["files", "treeJson"])
+  tree_json_path = join(dataset_dir, tree_filename) if tree_filename else None
+  if tree_json_path is not None and isfile(tree_json_path):
+    for finding in tip_label_findings(json_read(tree_json_path), path, tree_json_path):
+      reporter.report_defect(finding)
 
 
 def get_new_dataset_order(datasets, dataset_order):
