@@ -33,6 +33,16 @@ This dataset supports:
 - Phylogenetic placement
 - Sequence quality control (QC)
 
+## VP1 protein annotation correction  
+
+The VP3 and VP1 protein boundaries have been updated to match the true structural organization:
+
+- The first 12 amino acids previously annotated as VP1 are now correctly assigned to the C-terminus of VP3.
+- This change follows structural analyses ([Fang *et al.*, 2021](https://doi.org/10.1016/j.meegid.2021.104992)).
+- All VP1 protein numbering is shifted by **–12** relative to legacy annotations.
+
+A converter is available here: [EV-D68 Protein Numbering Converter](https://hodcroftlab.github.io/evd68-converter/).  
+
 ## Subgenogroups of Enterovirus D68
 
 Clade designations follow the global diversity of EV-D68: A (A1–A2/D), B (B1–B3), and C. The label "pre-ABC" indicates old, basal lineages that are no longer circulating. Sequences labeled "pre-ABC" or "unassigned" may indicate sequencing or assembly issues and should be assessed carefully.
