@@ -1,7 +1,7 @@
-## Unreleased 
+## Unreleased
 
- <TO BE POPULATED> 
-
+- update with new data for reference tree
+- add strand information to GFF file
 
 ## 2026-04-14T11:55:23Z
 
