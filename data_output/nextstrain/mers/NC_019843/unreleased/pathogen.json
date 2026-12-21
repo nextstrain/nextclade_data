@@ -1,6 +1,9 @@
 {
   "$schema": "https://raw.githubusercontent.com/nextstrain/nextclade/refs/heads/release/packages/nextclade-schemas/input-pathogen-json.schema.json",
   "alignmentParams": {
+    "penaltyGapOpen": 18,
+    "penaltyGapOpenInFrame": 24,
+    "penaltyGapOpenOutOfFrame": 27,
     "excessBandwidth": 100,
     "terminalBandwidth": 300,
     "allowedMismatches": 10,
@@ -38,11 +41,17 @@
     "missingData": {
       "enabled": true,
       "missingDataThreshold": 3000,
-      "scoreBias": 500
+      "scoreBias": 500,
+      "lengthScaling": {
+        "minLength": 3000
+      }
     },
     "mixedSites": {
       "enabled": true,
-      "mixedSitesThreshold": 20
+      "mixedSitesThreshold": 20,
+      "lengthScaling": {
+        "minLength": 3000
+      }
     },
     "stopCodons": {
       "enabled": true,
