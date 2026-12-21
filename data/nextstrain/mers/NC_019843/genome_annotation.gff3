@@ -20,10 +20,10 @@ NC_019843.3	RefSeq	CDS	12990	13409	.	+	0	Name=NSP10;gbkey=Prot;product=nsp10 pro
 NC_019843.3	RefSeq	CDS	13410	13433	.	+	0	Name=RdRp;gbkey=Prot;protein_id=YP_009047223.1;ID=id-YP_009047202.1:4378..5310;product=RNA-dependent RNA polymerase
 NC_019843.3	RefSeq	CDS	13433	16207	.	+	0	Name=RdRp;gbkey=Prot;protein_id=YP_009047223.1;ID=id-YP_009047202.1:4378..5310;product=RNA-dependent RNA polymerase
 NC_019843.3	RefSeq	CDS	16208	18001	.	+	0	Name=Hel;product=Hel;gbkey=Prot;protein_id=YP_009047224.1;ID=id-YP_009047202.1:5311..5908
-NC_019843.3	RefSeq	CDS	18002	19573	.	+	0	Name=ExonN;gbkey=Prot;product=ExoN;protein_id=YP_009047225.1;ID=id-YP_009047202.1:5909..6432
+NC_019843.3	RefSeq	CDS	18002	19573	.	+	0	Name=ExoN;gbkey=Prot;product=ExoN;protein_id=YP_009047225.1;ID=id-YP_009047202.1:5909..6432
 NC_019843.3	RefSeq	CDS	19574	20602	.	+	0	Name=NendoU;gbkey=Prot;product=NendoU;protein_id=YP_009047226.1;ID=id-YP_009047202.1:6433..6775
 NC_019843.3	RefSeq	CDS	20603	21511	.	+	0	Name=MTase;gbkey=Prot;protein_id=YP_009047227.1;product=2'-O-methyltransferase;ID=id-YP_009047202.1:6776..7078
-NC_019843.3	RefSeq	CDS	13410	13451	.	+	0	Name=nsp11a;gbkey=Prot;product=nsp11 protein;protein_id=YP_009047228.1;ID=id-YP_009047203.1:4378..4391
+NC_019843.3	RefSeq	CDS	13410	13451	.	+	0	Name=NSP11;gbkey=Prot;product=nsp11 protein;protein_id=YP_009047228.1;ID=id-YP_009047203.1:4378..4391
 NC_019843.3	RefSeq	CDS	21456	25517	.	+	0	Name=S;gene=S;gbkey=CDS;locus_tag=G128_gp02;product=spike protein;protein_id=YP_009047204.1;ID=cds-YP_009047204.1;Dbxref=GenBank:YP_009047204.1,GeneID:14254594
 NC_019843.3	RefSeq	CDS	25532	25843	.	+	0	Name=ORF3;gbkey=CDS;gene=ORF3;locus_tag=G128_gp03;product=NS3 protein;protein_id=YP_009047205.1;ID=cds-YP_009047205.1;Dbxref=GenBank:YP_009047205.1,GeneID:14254595
 NC_019843.3	RefSeq	CDS	25852	26181	.	+	0	Name=ORF4a;gbkey=CDS;gene=ORF4a;locus_tag=G128_gp04;product=NS4A protein;protein_id=YP_009047206.1;ID=cds-YP_009047206.1;Dbxref=GenBank:YP_009047206.1,GeneID:14254596
