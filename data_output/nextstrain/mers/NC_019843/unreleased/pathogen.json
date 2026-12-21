@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/nextstrain/nextclade/refs/heads/release/packages/nextclade-schemas/input-pathogen-json.schema.json",
+  "alignmentParams": {
+    "excessBandwidth": 100,
+    "terminalBandwidth": 300,
+    "allowedMismatches": 10,
+    "windowSize": 40,
+    "minSeedCover": 0.1,
+    "gapAlignmentSide": "left",
+    "retryReverseComplement": true
+  },
+  "attributes": {
+    "name": "MERS-CoV",
+    "reference accession": "NC_019843.3",
+    "reference name": "HCoV-EMC/2012"
+  },
+  "compatibility": {
+    "cli": "3.0.0-alpha.0",
+    "web": "3.0.0-alpha.0"
+  },
+  "files": {
+    "changelog": "CHANGELOG.md",
+    "examples": "examples.fasta",
+    "genomeAnnotation": "genome_annotation.gff3",
+    "pathogenJson": "pathogen.json",
+    "readme": "README.md",
+    "reference": "reference.fasta"
+  },
+  "mutationPatterns": {
+    "patterns": []
+  },
+  "qc": {
+    "frameShifts": {
+      "enabled": true,
+      "ignoredFrameShifts": [],
+      "scoreWeight": 50
+    },
+    "missingData": {
+      "enabled": true,
+      "missingDataThreshold": 3000,
+      "scoreBias": 500
+    },
+    "mixedSites": {
+      "enabled": true,
+      "mixedSitesThreshold": 20
+    },
+    "stopCodons": {
+      "enabled": true,
+      "ignoredStopCodons": [],
+      "scoreWeight": 20
+    }
+  },
+  "schemaVersion": "3.0.0",
+  "shortcuts": [
+    "nextstrain/mers"
+  ],
+  "version": {
+    "tag": "unreleased",
+    "compatibility": {
+      "cli": "3.0.0-alpha.0",
+      "web": "3.0.0-alpha.0"
+    }
+  }
+}
