@@ -65,7 +65,8 @@
     "nextstrain/mers"
   ],
   "version": {
-    "tag": "unreleased",
+    "updatedAt": "2026-12-22T13:41:48Z",
+    "tag": "2026-12-22--13-41-48Z",
     "compatibility": {
       "cli": "3.0.0-alpha.0",
       "web": "3.0.0-alpha.0"
