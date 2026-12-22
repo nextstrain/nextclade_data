@@ -33,6 +33,7 @@
     "patterns": [
     ]
   },
+  "defaultCds": "S",
   "qc": {
     "frameShifts": {
       "enabled": true,
